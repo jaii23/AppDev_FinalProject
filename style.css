@@ -1,0 +1,316 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f7f7f7;
+    color: #222;
+}
+
+.custom-navbar {
+    background-color: #1f3a5f;
+}
+
+.hero-section {
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+        url("product_pics/hero_bg.png") center/cover no-repeat;
+    min-height: 70vh;
+    display: flex;
+    align-items: center;
+    color: white;
+}
+
+.hero-box {
+    background: rgba(0, 0, 0, 0.45);
+    padding: 40px;
+    border-radius: 16px;
+}
+
+.section-title {
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #1f3a5f;
+}
+
+/* Styling for modern product cards */
+.product-card {
+    border: none;
+    border-radius: 16px;
+    overflow: hidden;
+    background-color: #ffffff;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s cubic-bezier(0.165, 0.84, 0.44, 1), box-shadow 0.3s ease;
+    cursor: pointer;
+    position: relative;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(31, 58, 95, 0.15);
+}
+
+.product-card .img-wrapper {
+    position: relative;
+    overflow: hidden;
+    background-color: #f8f9fa;
+}
+
+.product-card img {
+    height: 240px;
+    width: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.product-card:hover img {
+    transform: scale(1.06);
+}
+
+/* Category Badge style */
+.category-badge {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background-color: rgba(31, 58, 95, 0.85);
+    backdrop-filter: blur(4px);
+    color: #fff;
+    font-size: 0.72rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding: 6px 12px;
+    border-radius: 50px;
+    z-index: 2;
+}
+
+/* Stock status styles */
+.stock-status-badge {
+    font-size: 0.78rem;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 50px;
+    display: inline-block;
+}
+
+.stock-instock {
+    background-color: #e8f5e9;
+    color: #2e7d32;
+}
+
+.stock-low {
+    background-color: #fff8e1;
+    color: #f57f17;
+}
+
+.stock-out {
+    background-color: #ffebee;
+    color: #c62828;
+}
+
+/* Modal styling */
+.modal-product-img {
+    width: 100%;
+    height: 100%;
+    min-height: 320px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.modal-content {
+    border-radius: 20px;
+    border: none;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+    overflow: hidden;
+}
+
+.modal-header {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+    background-color: #f8f9fa;
+}
+
+.modal-footer {
+    border-top: 1px solid rgba(0, 0, 0, 0.06);
+    background-color: #f8f9fa;
+}
+
+.btn-add-cart {
+    background: linear-gradient(135deg, #1f3a5f, #152943);
+    color: white;
+    border: none;
+    font-weight: 600;
+    padding: 12px 24px;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+.btn-add-cart:hover {
+    background: linear-gradient(135deg, #2b4f80, #1f3a5f);
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(31, 58, 95, 0.25);
+}
+
+.btn-add-cart:active {
+    transform: translateY(0);
+}
+
+
+.custom-footer {
+    background-color: #1f3a5f;
+    color: white;
+}
+
+/* Utilities */
+.text-truncate-2 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+/* Checkout Page Styles */
+.checkout-card {
+    border: none;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.05);
+    background-color: #ffffff;
+    overflow: hidden;
+}
+
+.checkout-section-title {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #1f3a5f;
+    border-bottom: 2px solid #f1f3f5;
+    padding-bottom: 0.75rem;
+    margin-bottom: 1.5rem;
+}
+
+.payment-method-card {
+    border: 2px solid #e9ecef;
+    border-radius: 12px;
+    padding: 1.25rem;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    display: block;
+    position: relative;
+    user-select: none;
+}
+
+.payment-method-card:hover {
+    border-color: #3b5d8f;
+    background-color: #f8fafc;
+}
+
+.payment-method-input:checked + .payment-method-card {
+    border-color: #1f3a5f;
+    background-color: #f0f4f9;
+    box-shadow: 0 4px 12px rgba(31, 58, 95, 0.1);
+}
+
+.payment-method-card .method-icon {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+    display: block;
+    color: #1f3a5f;
+}
+
+.payment-method-card .method-title {
+    font-weight: 600;
+    font-size: 0.95rem;
+    display: block;
+}
+
+.payment-method-card .method-desc {
+    font-size: 0.8rem;
+    color: #6c757d;
+    display: block;
+    margin-top: 0.25rem;
+}
+
+/* Success Checkmark Animation */
+.success-checkmark {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 1.5rem;
+    background: #e8f5e9;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #2e7d32;
+    font-size: 2.5rem;
+    animation: scaleUp 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+}
+
+@keyframes scaleUp {
+    0% { transform: scale(0); }
+    100% { transform: scale(1); }
+}
+
+.order-summary-item {
+    font-size: 0.95rem;
+    color: #495057;
+}
+
+.order-summary-item img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid #dee2e6;
+}
+
+.tracking-timeline {
+    position: relative;
+    padding-left: 2rem;
+}
+
+.tracking-timeline::before {
+    content: '';
+    position: absolute;
+    left: 7px;
+    top: 5px;
+    bottom: 5px;
+    width: 2px;
+    background: #e9ecef;
+}
+
+.timeline-step {
+    position: relative;
+    padding-bottom: 1.5rem;
+}
+
+.timeline-step:last-child {
+    padding-bottom: 0;
+}
+
+.timeline-step::before {
+    content: '';
+    position: absolute;
+    left: -29px;
+    top: 5px;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: #ffffff;
+    border: 3px solid #1f3a5f;
+}
+
+.timeline-step.active::before {
+    background: #1f3a5f;
+}
+
+.timeline-step.completed::before {
+    background: #2e7d32;
+    border-color: #2e7d32;
+}
+
+.timeline-step .step-title {
+    font-weight: 600;
+    font-size: 0.9rem;
+    margin-bottom: 0.15rem;
+}
+
+.timeline-step .step-time {
+    font-size: 0.8rem;
+    color: #6c757d;
+}
